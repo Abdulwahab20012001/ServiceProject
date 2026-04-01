@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* English: Arabic-friendly font */
+body {
+  font-family: "Cairo", system-ui, sans-serif;
+  background-color: #f9fafb;
+}
